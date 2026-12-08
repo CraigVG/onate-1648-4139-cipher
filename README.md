@@ -4,7 +4,7 @@ Oñate recommends that Albornoz communicate with Cardinal Cesi about complaints 
 
 **Read in part: 52 of 56 cipher words (92.9%).** Four word holes remain: two conjectural and two unread. The [Spanish reading](reading_es.md) and [English translation](translation_en.md) present the whole dispatch with the uncertainties marked. The [transcription](transcription.txt) and [literal decryption](decryption.txt) match line by line, and the [word ledger](words.tsv) records the count.
 
-**Zenodo DOI:** pending.
+**Zenodo DOI:** [10.5281/zenodo.24965255](https://doi.org/10.5281/zenodo.24965255) (all versions; v1.0.0 is [10.5281/zenodo.24965256](https://doi.org/10.5281/zenodo.24965256)).
 
 ## Manuscript and key
 
